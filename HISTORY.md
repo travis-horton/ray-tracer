@@ -2,6 +2,11 @@
 
 Newest first.
 
+## December 2026
+
+**ray-tracer #20: Bump cross-spawn from 7.0.6 to 7.1.2** · [PR #20](https://github.com/travis-horton/ray-tracer/pull/20) · merged 26.1214.0927 · v1.0.6
+- Behind the scenes: an automatic dependency update — "Bump cross-spawn from 7.0.6 to 7.1.2".
+
 ## October 2026
 
 **ray-tracer #19: the change log keeper, refreshed (current checkout step)** · [PR #19](https://github.com/travis-horton/ray-tracer/pull/19) · merged 26.1017.1357 · v1.0.5
