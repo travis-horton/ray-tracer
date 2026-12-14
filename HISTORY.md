@@ -4,6 +4,9 @@ Newest first.
 
 ## December 2026
 
+**ray-tracer #21: Bump minimatch and eslint** · [PR #21](https://github.com/travis-horton/ray-tracer/pull/21) · merged 26.1214.0933 · v1.0.7
+- Behind the scenes: an automatic dependency update — "Bump minimatch and eslint".
+
 **ray-tracer #20: Bump cross-spawn from 7.0.6 to 7.1.2** · [PR #20](https://github.com/travis-horton/ray-tracer/pull/20) · merged 26.1214.0927 · v1.0.6
 - Behind the scenes: an automatic dependency update — "Bump cross-spawn from 7.0.6 to 7.1.2".
 
