@@ -4,6 +4,9 @@ Newest first.
 
 ## December 2026
 
+**ray-tracer #22: Dependabot's updates merge themselves** · [PR #22](https://github.com/travis-horton/ray-tracer/pull/22) · merged 26.1214.0938 · v1.0.8
+- Behind the scenes: a new automatic job merges each library update from Dependabot as soon as it opens, then asks the change-log job to record it, so the updates keep landing without anyone clicking merge.
+
 **ray-tracer #21: Bump minimatch and eslint** · [PR #21](https://github.com/travis-horton/ray-tracer/pull/21) · merged 26.1214.0933 · v1.0.7
 - Behind the scenes: an automatic dependency update — "Bump minimatch and eslint".
 
