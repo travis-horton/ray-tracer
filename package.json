@@ -1,6 +1,6 @@
 {
   "name": "ray-tracer",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "description": "my first crack at a rayTracer",
   "main": "ray-tracer.js",
   "scripts": {

@@ -4,6 +4,9 @@ Newest first.
 
 ## December 2026
 
+**ray-tracer #24: Bump minimatch from 11.0.13 to 11.0.31** · [PR #24](https://github.com/travis-horton/ray-tracer/pull/24) · merged 26.1230.1056 · v1.0.10
+- Behind the scenes: an automatic dependency update — "Bump minimatch from 11.0.13 to 11.0.31".
+
 **ray-tracer #23: library updates retry their merge instead of getting stuck** · [PR #23](https://github.com/travis-horton/ray-tracer/pull/23) · merged 26.1214.1001 · v1.0.9
 - Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
 
