@@ -49,7 +49,7 @@ Newest first.
 
 ## June 2024
 
-**Colors get their own file** · [commits](https://github.com/travis-horton/ray-tracer/commits/master?since=2024-06-06&until=2024-06-06) · merged 24.0606.1301 · v0.2.2
+**Colors get their own file** · [commits](https://github.com/travis-horton/ray-tracer/commits/main?since=2024-06-06&until=2024-06-06) · merged 24.0606.1301 · v0.2.2
 - **[Tidy-up](https://github.com/travis-horton/ray-tracer/commit/b557312)** · merged 24.0606.1259
   Behind the scenes: the code that describes a color moved out of the ray tracer into its own small file, and the ray tracer is now handed to other pages as the file's one main piece, which is how the Ray tracer page on travish.com asks for it. The picture is unchanged.
 - **[Color file](https://github.com/travis-horton/ray-tracer/commit/6ace1d1)** · merged 24.0606.1301
@@ -63,7 +63,7 @@ Newest first.
 
 ## February 2020
 
-**The newer ray tracer, a tidy-up, and a module experiment** · [commits](https://github.com/travis-horton/ray-tracer/commits/master?since=2020-02-09&until=2020-02-09) · merged 20.0209.1747 · v0.2.0
+**The newer ray tracer, a tidy-up, and a module experiment** · [commits](https://github.com/travis-horton/ray-tracer/commits/main?since=2020-02-09&until=2020-02-10) · merged 20.0209.1747 · v0.2.0
 - **[The newer ray tracer](https://github.com/travis-horton/ray-tracer/commit/3a782bb)** · merged 20.0209.1048
   New: the 2017 version was replaced by a newer one found on the laptop: four colored balls (cyan, red, blue and green) at different distances, shaded by a single light so they look round, on an 800×600 picture with a dark plum background. A small web page to open it came with it, captioned "first try at a ray tracer", and two minutes earlier the program file got a name ending a browser recognizes.
 - **[Page and code tidy-up](https://github.com/travis-horton/ray-tracer/commit/dc9da9c)** · merged 20.0209.1211
